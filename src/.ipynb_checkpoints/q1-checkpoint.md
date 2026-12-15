@@ -33,7 +33,7 @@ PI = 3.14159
 - C. Defined using the `const` keyword.
 - D. Only allowed inside functions.
 
-**Answer:** _(write your answer here)_
+**Answer:** B
 
 ---
 
@@ -44,7 +44,7 @@ PI = 3.14159
 - C. `my_user_age`
 - D. `MYUSERAGE`
 
-**Answer:** _(write your answer here)_
+**Answer:** C
 
 **4.** Which command installs the `pandas` package into the currently active conda environment?
 
@@ -53,7 +53,7 @@ PI = 3.14159
 - C. `conda add pandas`
 - D. `install pandas`
 
-**Answer:** _(write your answer here)_
+**Answer:** A
 
 ---
 
@@ -64,7 +64,7 @@ PI = 3.14159
 - C. Replace the `requirements.txt` file for managing package versions.
 - D. Automatically activate a conda environment when the script runs.
 
-**Answer:** _(write your answer here)_
+**Answer:** B
 
 ---
 
@@ -75,7 +75,7 @@ PI = 3.14159
 - C. `conda activate environment.yml`
 - D. `conda load -f environment.yml`
 
-**Answer:** _(write your answer here)_
+**Answer:** B
 
 ---
 
@@ -88,7 +88,7 @@ PI = 3.14159
 - C. `cd`
 - D. `cat`
 
-**Answer:** _(write your answer here)_
+**Answer:** B
 
 ---
 
