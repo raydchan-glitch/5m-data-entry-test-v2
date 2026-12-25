@@ -1,0 +1,45 @@
+# Question 3 — Your Operating System and Shell
+
+**Format:** Paste real output + short answer
+
+---
+
+> Again, run these on your own machine and paste the real output.
+
+**(a)** Run the command that prints which **shell** you are using and paste the result.
+
+- On macOS/Linux/WSL: `echo $SHELL`
+- On Windows PowerShell: `$PSVersionTable.PSVersion`
+
+```text
+Major  Minor  Build  Revision
+-----  -----  -----  --------
+5      1      26100  10248
+```
+
+**(b)** State, in one line each:
+1. Your operating system (e.g. Windows 11, macOS Sonoma, Ubuntu 22.04).
+2. Whether the terminal in (a) is running **WSL**, a **native** Linux/macOS shell, or **Windows PowerShell**, and how you can tell.
+
+**Answer:**
+I am using windows 11, the terminal is ran on WIndow Powershell since i specifically searched for it.
+
+---
+
+**(c)** The SCTP course assumes a POSIX shell (bash or zsh). In your course material, you may encounter commands like these:
+
+```bash
+touch notes.txt
+export API_KEY=abc123
+chmod +x setup.sh
+source venv/bin/activate
+```
+
+Give **one concrete reason** why running commands like these on Windows PowerShell can fail, even though some commands look similar to PowerShell at first glance. A general-knowledge answer is fine; you do not need to have used PowerShell yourself.
+
+**Answer:**
+Open quote from LLM "Bash uses export API_KEY=abc123 to set an environment variable, whereas PowerShell uses $env:API_KEY = "abc123"
+" close quote
+I have no experience and knowledge regarding terminals and hopefully after the completion of this course my confident about terminal is boosted.
+
+---

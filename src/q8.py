@@ -20,7 +20,8 @@ Task
 
 (a) What does the buggy version actually return for [1, 2, 3, 4, 5, 6, 8], and why?
 
-    Answer:
+    Answer: 3
+    The buggy syntax is counting the number of odd numbers from the remainder.
 
 (b) Fix the bug. Write the corrected function below.
     (A one-character change is enough, but you must understand why.)
@@ -28,11 +29,12 @@ Task
 
 def count_evens(numbers):
     # your corrected code here
+         if n % 2 == 0:
     pass
 
 
 """
 (c) In one sentence, explain in plain English what `n % 2 == 0` checks.
 
-    Answer:
+    Answer: "n" could be any number, after dividing with 2 only the remainders = 0 will be counted.
 """

@@ -1,0 +1,70 @@
+# Question 2 — Python & Environment Setup
+
+**Format:** Paste real output from your own machine
+
+---
+
+> There is no multiple choice here. We want to see what your setup looks like **right now**. Open the terminal listed for your OS, then run the commands below. **Copy the commands AND their real output** into the code block. Do not invent or paste output from anywhere else. We are checking *your* machine.
+
+| Your OS | Open this |
+|---------|-----------|
+| macOS | Terminal.app or iTerm2 |
+| Linux | your distribution's Terminal (bash or zsh) |
+| Windows | WSL/Ubuntu Terminal (preferred), or PowerShell/Command Prompt |
+>
+> **You do not need to install anything just for this question.** If a tool isn't installed yet, that is completely fine. Tell us honestly and say what you would do next. We are finding your starting point, not failing you.
+
+> **Windows users**: If you would like to install WSL on your machine, please read the [**`SETUP-WINDOWS.md`**](./../SETUP-WINDOWS.md) guide here. 
+
+**(a)** Show your Python version. Run **one** of:
+
+```
+python --version
+python3 --version
+```
+
+> Paste the command and its real output even if it fails. If Python isn't installed, the output will say something like command not found or 'python' is not recognized — that error message is your answer, so paste it. Then add one sentence saying what you would install to get Python.
+
+(base) C:\Users\raydc>python --version
+Python 3.13.9
+
+**(b)** Show your installed conda environments:
+
+```
+conda env list
+```
+
+> Run this even if you haven't installed conda — and paste whatever comes back, error included. Then add one sentence saying what you would install. Honesty still scores here: a real error message from your machine plus an honest sentence is a complete answer. We are finding your starting point, not failing you.
+
+
+**Paste your terminal session below (commands + output):**
+
+
+**Answer:**
+
+```text
+# paste your answer here
+(base) C:\Users\raydc>conda env list
+
+# conda environments:
+#
+# * -> active
+# + -> frozen
+base                 *   C:\Users\raydc\anaconda3
+
+---
+
+**(c)** In one sentence: what did the Python version number tell you, and how would you check whether a package (e.g. `pandas`) is installed in your current environment?
+
+
+**Answer:**
+My current python version is from Y2024 and is still presently supported.
+
+(base) C:\Users\raydc>conda list pandas
+# packages in environment at C:\Users\raydc\anaconda3:
+#
+# Name                     Version          Build            Channel
+pandas                     2.3.3            py313h42c1672_1
+pandasql                   0.7.3            pypi_0           pypi
+
+---

@@ -99,7 +99,7 @@ PI = 3.14159
 - C. `cd -`
 - D. `cd /`
 
-**Answer:** _(write your answer here)_
+**Answer:** B
 
 ---
 
@@ -110,7 +110,7 @@ PI = 3.14159
 - C. `mkdir data`
 - D. `create dir data`
 
-**Answer:** _(write your answer here)_
+**Answer:** C
 
 ---
 
@@ -121,7 +121,7 @@ PI = 3.14159
 - C. Changes the current directory to the home folder.
 - D. Deletes the current directory.
 
-**Answer:** _(write your answer here)_
+**Answer:** B
 
 ---
 
@@ -132,7 +132,7 @@ PI = 3.14159
 - C. Forking only works for private repositories; `git clone` works for public ones.
 - D. `git clone` requires you to be a repository collaborator; forking does not.
 
-**Answer:** _(write your answer here)_
+**Answer:** B
 
 ---
 
@@ -143,7 +143,7 @@ PI = 3.14159
 - C. `git clone https://github.com/su-ntu-ctp/5m-data-entry-test.git`
 - D. `git download https://github.com/su-ntu-ctp/5m-data-entry-test.git`
 
-**Answer:** _(write your answer here)_
+**Answer:** C
 
 ---
 
@@ -154,7 +154,7 @@ PI = 3.14159
 - C. The state of the working directory and staging area, including which files are tracked, modified, staged, or untracked.
 - D. The names of all branches in the repository.
 
-**Answer:** _(write your answer here)_
+**Answer:** C
 
 ---
 
@@ -165,7 +165,7 @@ PI = 3.14159
 - C. A type of virtual machine that runs inside a container.
 - D. The graphical user interface (GUI) layer of an operating system.
 
-**Answer:** _(write your answer here)_
+**Answer:** B
 
 ---
 
@@ -176,4 +176,4 @@ PI = 3.14159
 - C. PowerShell is a Linux-only shell.
 - D. Bash is the default shell on Windows 11.
 
-**Answer:** _(write your answer here)_
+**Answer:** B

@@ -1,0 +1,58 @@
+# Question 4 — CLI: Navigation and Predicting Output
+
+**Format:** Commands + predict output
+
+---
+
+> Assume a Linux/macOS/WSL terminal. Your home directory is `/home/user`.
+
+You start in `/home/user`. The folder structure is:
+
+```
+/home/user
+└── projects
+    └── sctp
+        └── data.csv
+```
+
+
+**(a)** Write the **single command** to move directly from `/home/user` into the `sctp` folder (where `data.csv` lives).
+
+**Answer:**
+cd projects/sctp
+
+---
+
+**(b)** You are now inside `sctp`. You run `pwd` and then `ls`. Write the **exact output** you expect from each.
+
+**Answer:**
+_(write your answer here)_
+
+
+```text
+$ pwd
+# your predicted output: /home/user/projects/sctp
+
+$ ls
+# your predicted output: data.csv
+```
+
+---
+
+**(c)** From inside `sctp`, write the command(s) to:
+1. create a new folder called `output`, and
+2. move back up **one** level into `projects`.
+
+**Answer:**
+mkdir output
+cd ..
+
+---
+
+**(d)** You try to run `cd reports` and get `cd: no such file or directory: reports`. In one sentence, explain what this error tells you and one command you would run to figure out what *is* in the current folder.
+
+**Answer:**
+report may not exist or wrongly spelled.
+"ls" is the command to use, similar to question from sectio (b).
+
+---
